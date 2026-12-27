@@ -1,6 +1,6 @@
 # Site settings
 title: Documentation Thème Huntt
 theme: jekyll-theme-cayman
-url: "https://cours-web.ch/theme-huntt/"
+url: "https://cours-web.ch"
 
 # include: ["_pages"]
